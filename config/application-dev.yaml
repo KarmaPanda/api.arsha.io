@@ -74,13 +74,13 @@ marketplace:
     url: "trade.ru.playblackdesert.com"
   jp:
     enabled: true
-    url: "trade.jp.playblackdesert.com"
+    url: "jp-trade.blackdesert.pearlabyss.com"
   th:
     enabled: true
     url: "asia-trade.blackdesert.pearlabyss.com"
   tw:
     enabled: true
-    url: "trade.tw.playblackdesert.com"
+    url: "tw-trade.blackdesert.pearlabyss.com"
   sa:
     enabled: true
     url: "trade.sa.playblackdesert.com"
