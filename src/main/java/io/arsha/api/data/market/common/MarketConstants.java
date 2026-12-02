@@ -13,7 +13,7 @@ public final class MarketConstants {
     public static final String NA_URL = "na-trade.naeu.playblackdesert.com";
     public static final String EU_URL = "eu-trade.naeu.playblackdesert.com";
     public static final String SEA_URL = "asia-trade.blackdesert.pearlabyss.com";
-    public static final String MENA_URL = "trade.tr.playblackdesert.com";
+    public static final String MENA_URL = "tr-trade.blackdesert.pearlabyss.com";
     public static final String KR_URL = "trade.kr.playblackdesert.com";
     public static final String RU_URL = "trade.ru.playblackdesert.com";
     public static final String JP_URL = "jp-trade.blackdesert.pearlabyss.com";

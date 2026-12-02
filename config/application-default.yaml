@@ -65,7 +65,7 @@ marketplace:
     url: "asia-trade.blackdesert.pearlabyss.com"
   mena:
     enabled: true
-    url: "trade.mena.playblackdesert.com"
+    url: "tr-trade.blackdesert.pearlabyss.com"
   kr:
     enabled: true
     url: "trade.kr.playblackdesert.com"
